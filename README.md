@@ -55,7 +55,7 @@ Finish this before the start time; setup doesn't count toward the 90 minutes. On
 [AgentWorks](https://github.com/the-khiem7/AgentWorks) is a `.kiro/` folder of steering and rules that makes Kiro work through a request like a delivery team: it asks, specifies, plans and designs before it codes, and keeps every artifact in `agentworks-docs/`.
 
 ```
-git clone https://github.com/<org>/take-ownership-challenge.git take-ownership
+git clone https://github.com/kenzy-tran/take-ownership-challenge.git take-ownership
 git clone https://github.com/the-khiem7/AgentWorks.git agentworks
 ```
 

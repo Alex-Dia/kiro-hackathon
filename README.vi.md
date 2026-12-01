@@ -55,7 +55,7 @@ Làm xong phần này trước khi bấm giờ, thời gian cài đặt không t
 [AgentWorks](https://github.com/the-khiem7/AgentWorks) là một thư mục `.kiro/` gồm steering và quy tắc, giúp Kiro làm việc như một đội phát triển: hỏi, viết yêu cầu, lập kế hoạch, thiết kế rồi mới code, và lưu mọi tài liệu trong `agentworks-docs/`.
 
 ```
-git clone https://github.com/<org>/take-ownership-challenge.git take-ownership
+git clone https://github.com/kenzy-tran/take-ownership-challenge.git take-ownership
 git clone https://github.com/the-khiem7/AgentWorks.git agentworks
 ```
 
