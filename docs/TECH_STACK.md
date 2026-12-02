@@ -2,7 +2,7 @@
 
 Every submission uses this stack:
 
-1. **Frontend:** Node.js 24 or later, TypeScript, React and Vite, in `frontend/`.
+1. **Frontend:** Node.js 22.12 or later, TypeScript, React and Vite, in `frontend/`.
 2. **Backend:** Python 3.12 with uv, FastAPI, in `backend/`. `pyproject.toml` and `uv.lock` at the repo root.
 3. **Data:** one SQLite file, accessed through SQLAlchemy Core with no raw SQL. A new database loads `seed/seed-products.json` by itself.
 

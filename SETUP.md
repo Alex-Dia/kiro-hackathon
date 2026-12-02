@@ -9,7 +9,7 @@ Finish this before the start time; setup doesn't count toward the 90 minutes. On
 1. **Git**: check with `git --version`. If you don't have it:
    - Windows: `winget install --id Git.Git -e --source winget`
    - Mac: run `git --version` and accept the offer to install the Command Line Tools, which include Git. Click **Install**.
-2. **Node.js**: check with `node --version`. You need v24 or later. If not:
+2. **Node.js**: check with `node --version`. You need v22.12 or later. If not:
    - Windows: `winget install OpenJS.NodeJS.LTS`
    - Mac: download the LTS installer from https://nodejs.org and run it
 3. **uv** (it fetches Python 3.12 when needed):

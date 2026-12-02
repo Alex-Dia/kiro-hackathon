@@ -9,7 +9,7 @@ Làm xong phần này trước khi bấm giờ, thời gian cài đặt không t
 1. **Git**: kiểm tra bằng `git --version`. Nếu chưa có:
    - Windows: `winget install --id Git.Git -e --source winget`
    - Mac: chạy `git --version`, máy sẽ đề nghị cài Command Line Tools, có kèm Git. Bấm **Install**.
-2. **Node.js**: kiểm tra bằng `node --version`, cần v24 trở lên. Nếu chưa có:
+2. **Node.js**: kiểm tra bằng `node --version`, cần v22.12 trở lên. Nếu chưa có:
    - Windows: `winget install OpenJS.NodeJS.LTS`
    - Mac: tải bản LTS ở https://nodejs.org và cài
 3. **uv** (uv tự tải Python 3.12 khi cần):
