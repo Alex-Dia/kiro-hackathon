@@ -123,7 +123,7 @@ If the app can't run, only the tests, the AgentWorks artifacts and the commits a
 | Admin overview: revenue, number of orders, devices running low | +3 |
 | A feature of your own that works | +2 |
 
-Total = required part + bonus. Passing depends on the required part only. On equal totals, the earlier last commit ranks higher.
+Total = required part + bonus. Passing depends on the required part only. On equal totals, a UI/UX score out of 10 (layout, feedback, errors and empty states, flow, trust), which isn't added to the total, decides; if that is also equal, the earlier last commit ranks higher.
 
 ## Credits
 

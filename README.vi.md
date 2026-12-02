@@ -123,7 +123,7 @@ Không chạy được app thì chỉ tính điểm test, tài liệu AgentWorks
 | Trang tổng quan quản trị: doanh thu, số đơn, máy sắp hết hàng | +3 |
 | Một tính năng tự đề xuất, chạy được | +2 |
 
-Tổng điểm = phần bắt buộc + thưởng. Đạt hay không chỉ xét phần bắt buộc. Bằng điểm thì ai có commit cuối sớm hơn xếp trên.
+Tổng điểm = phần bắt buộc + thưởng. Đạt hay không chỉ xét phần bắt buộc. Bằng điểm thì xét điểm UI/UX trên thang 10 (bố cục, phản hồi khi thao tác, báo lỗi và trạng thái trống, luồng mua hàng, độ tin cậy), điểm này không cộng vào tổng; nếu vẫn bằng thì ai có commit cuối sớm hơn xếp trên.
 
 ## Bản quyền
 
