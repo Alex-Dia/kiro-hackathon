@@ -49,7 +49,14 @@ Lệnh `checkout` ghim đúng phiên bản AgentWorks mà đề này đã chạy
 - Mac và Linux: `cp -R agentworks/.kiro/. take-ownership/.kiro/`
 - Windows: `Copy-Item -Recurse -Force agentworks\.kiro\* take-ownership\.kiro\`
 
-Tạo một repo **public** trống trên GitHub, trỏ bản clone về đó rồi push:
+Nếu máy này chưa từng commit bằng Git, khai báo tên và email:
+
+```
+git config --global user.name "Tên của bạn"
+git config --global user.email "ban@example.com"
+```
+
+Tạo một repo **public** trống trên GitHub, trỏ bản clone về đó rồi push. Nếu `git push` hỏi mật khẩu, dùng [personal access token](https://github.com/settings/tokens) của GitHub, hoặc đăng nhập một lần bằng `gh auth login` của [GitHub CLI](https://cli.github.com). Hãy push thành công lần đầu này trước ngày thi, vì cuối giờ bạn còn phải push lại.
 
 ```
 cd take-ownership

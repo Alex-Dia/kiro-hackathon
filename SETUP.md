@@ -49,7 +49,14 @@ The `checkout` pins the AgentWorks version this challenge was tested with. Copy 
 - Mac and Linux: `cp -R agentworks/.kiro/. take-ownership/.kiro/`
 - Windows: `Copy-Item -Recurse -Force agentworks\.kiro\* take-ownership\.kiro\`
 
-Create an empty **public** repo on GitHub, point your clone at it and push:
+If Git has never committed on this computer, tell it who you are:
+
+```
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Create an empty **public** repo on GitHub, point your clone at it and push. If `git push` asks for a password, use a GitHub [personal access token](https://github.com/settings/tokens), or sign in once with `gh auth login` from the [GitHub CLI](https://cli.github.com). Make this first push work before the day: you push again at the end of the session.
 
 ```
 cd take-ownership

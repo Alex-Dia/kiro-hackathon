@@ -10,10 +10,10 @@ A web shop running on the owner's computer, in two parts: the **store** for cust
 
 ### Store
 
-- **Home page**: a grid of products with photo, name, price, condition grade badge and battery percentage shown as a number (a bar alone isn't enough). Search by name, filter by category and by grade. Sold-out devices show "Sold out".
+- **Home page**: a grid of products with photo, name, price, condition grade badge and battery percentage shown as a number (a bar alone isn't enough). Search by name, ignoring upper and lower case, filter by category and by grade. Sold-out devices show "Sold out".
 - **Product page**: photo, description, price, condition grade with its meaning, a battery bar, stock, a quantity picker and add to cart.
-- **Cart**: the number of items in the cart always shows in the header. Change quantities, remove lines, see the subtotal, shipping and total.
-- **Checkout**: the customer enters name, phone number, email and address and places the order, with no online payment. Afterwards a confirmation page shows the order code and total.
+- **Cart**: the number of items in the cart, counting every unit, always shows in the header. Change quantities, remove lines, see the subtotal, shipping and total.
+- **Checkout**: the customer enters name, phone number, email and address and places the order, with no online payment. All four are required: an empty field shows an error and no order is created. Afterwards a confirmation page shows the order code and total.
 
 ### Admin
 
@@ -46,7 +46,7 @@ Each one done correctly earns bonus points (see `README.md`):
 - Delete a product in admin, asking for confirmation first.
 - Change an order's status in admin. An order moved to Cancelled puts its items back in stock.
 - Order lookup: a customer enters a phone number and sees their orders and their status.
-- Admin overview: revenue (the total of every order not cancelled, shipping included), number of orders, devices running low (stock ≤ 3).
+- Admin overview: revenue (the total of every order not cancelled, shipping included), number of orders, devices running low (stock ≤ 3, sold-out devices included).
 - One more feature of your own choosing, described in `SUBMISSION.md`.
 
 ## Affected users and systems

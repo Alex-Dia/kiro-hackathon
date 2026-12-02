@@ -25,6 +25,6 @@ Commands are npm scripts in a `package.json` at the repo root, with `frontend/` 
 
 1. Frontend unit tests with Vitest.
 2. Backend unit tests with pytest, including tests for shipping and for stock.
-3. One end-to-end test of placing an order, in `e2e/`, with Playwright Test (`@playwright/test`). It starts the app itself, so `npm test` needs nothing else running.
+3. One end-to-end test of placing an order, in `e2e/`, with Playwright Test (`@playwright/test`). It starts the app itself, so `npm test` needs nothing else running. It runs in the installed Google Chrome (`channel: 'chrome'` in the Playwright config), so no `npx playwright install` is needed.
 
 The tests use a database of their own, so running them never changes your data.
