@@ -10,14 +10,14 @@ A web shop running on the owner's computer, in two parts: the **store** for cust
 
 ### Store
 
-- **Home page**: a grid of products with photo, name, price, condition grade badge and battery percentage. Search by name, filter by category and by grade. Sold-out devices show "Sold out".
+- **Home page**: a grid of products with photo, name, price, condition grade badge and battery percentage shown as a number (a bar alone isn't enough). Search by name, filter by category and by grade. Sold-out devices show "Sold out".
 - **Product page**: photo, description, price, condition grade with its meaning, a battery bar, stock, a quantity picker and add to cart.
 - **Cart**: the number of items in the cart always shows in the header. Change quantities, remove lines, see the subtotal, shipping and total.
 - **Checkout**: the customer enters name, phone number, email and address and places the order, with no online payment. Afterwards a confirmation page shows the order code and total.
 
 ### Admin
 
-- **Products**: a table of products with grade and battery; add and edit products.
+- **Products**: a table of products with grade and battery; add and edit products. A new product may have no photo, or use one of the images already in `seed/images/`.
 - **Orders**: a table of orders, newest first, with order code, customer, total and status.
 
 ### Two kinds of record
@@ -34,7 +34,7 @@ A web shop running on the owner's computer, in two parts: the **store** for cust
 
 ### Sample data
 
-On first run the shop has the 10 devices in `seed/seed-products.json`, with photos in `seed/images/`. Keep their id, name, category, grade, battery, price and stock as they are; product names and descriptions stay in Vietnamese, while interface labels may be in English. The photo credits in `seed/images/CREDITS.md` go with the photos. There are no orders yet.
+On first run the shop has the 10 devices in `seed/seed-products.json`, with photos in `seed/images/`. Keep their id, name, category, grade, battery, price and stock as they are; product names and descriptions stay in Vietnamese, while interface labels, including category, grade and status names, may be in English or Vietnamese. The photo credits in `seed/images/CREDITS.md` go with the photos. There are no orders yet.
 
 ### Extras, if there's time
 
@@ -57,7 +57,7 @@ Each one done correctly earns bonus points (see `README.md`):
 ## Constraints
 
 - The stack in [`TECH_STACK.md`](TECH_STACK.md).
-- Runs locally with `npm run dev`, with no internet connection needed.
+- Runs locally with `npm run dev`, with no internet connection needed. The one exception: fonts may load from Google Fonts.
 - Data is stored server-side and is still there after a refresh and a restart.
 - `npm run seed` resets to the sample data, `npm test` runs every test.
 - Not needed: sign-in, online payment, discount codes, serial numbers per device, image upload, email, dark mode, a phone layout, deployment.

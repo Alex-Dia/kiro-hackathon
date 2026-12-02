@@ -15,75 +15,19 @@ English version: [`README.md`](README.md). Các tài liệu trong `docs/` và `.
 | [`docs/BRAND.md`](docs/BRAND.md) | Màu, font và giọng văn của Take Ownership |
 | [`seed/seed-products.json`](seed/seed-products.json) | 10 thiết bị mẫu, dùng nguyên văn |
 | [`seed/images/`](seed/images/) | Ảnh thiết bị và phần ghi công `CREDITS.md` |
+| [`SETUP.vi.md`](SETUP.vi.md) | Cài đặt trước giờ bắt đầu: công cụ, Kiro, clone repo và AgentWorks |
 | [`.kiro/steering/`](.kiro/steering/) | Steering viết sẵn: `product.md`, `tech.md`, `structure.md`. Dùng luôn hoặc sửa tuỳ ý |
 
 ## Chuẩn bị trước giờ bắt đầu
 
-Làm xong phần này trước khi bấm giờ, thời gian cài đặt không tính vào 90 phút. Trên Windows, các lệnh dưới đây chạy trong PowerShell.
-
-### 1. Cài công cụ
-
-1. **Git**: kiểm tra bằng `git --version`. Nếu chưa có:
-   - Windows: `winget install --id Git.Git -e --source winget`
-   - Mac: chạy `git --version`, máy sẽ đề nghị cài Command Line Tools, có kèm Git. Bấm **Install**.
-2. **Node.js**: kiểm tra bằng `node --version`, cần v24 trở lên. Nếu chưa có:
-   - Windows: `winget install OpenJS.NodeJS.LTS`
-   - Mac: tải bản LTS ở https://nodejs.org và cài
-3. **uv** (uv tự tải Python 3.12 khi cần):
-   - Windows: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`
-   - Mac và Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`
-4. **Google Chrome**: test end-to-end chạy trên Chrome. Chưa có thì cài ở https://www.google.com/chrome
-
-### 2. Cài Kiro
-
-1. Tải Kiro ở https://kiro.dev/downloads, chọn đúng hệ điều hành (Mac Apple Silicon hoặc Intel, Windows, Linux), rồi cài như ứng dụng bình thường. Trên Linux, Kiro cần glibc 2.39 trở lên.
-2. Mở Kiro và đăng nhập bằng Google, GitHub, AWS Builder ID hoặc tài khoản tổ chức. Việc đăng nhập hoàn tất trên trình duyệt.
-3. Nếu Kiro hỏi có nhập cài đặt từ VS Code không, chọn tuỳ ý.
-4. Mở terminal trong Kiro từ menu **Terminal**, chọn **New Terminal**, và kiểm tra:
-
-   ```
-   git --version
-   node --version
-   npm --version
-   uv --version
-   ```
-
-   Trên Windows, nếu `npm --version` báo không được chạy script, chạy `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` rồi thử lại.
-
-### 3. Clone repo này và thêm AgentWorks
-
-[AgentWorks](https://github.com/the-khiem7/AgentWorks) là một thư mục `.kiro/` gồm steering và quy tắc, giúp Kiro làm việc như một đội phát triển: hỏi, viết yêu cầu, lập kế hoạch, thiết kế rồi mới code, và lưu mọi tài liệu trong `agentworks-docs/`.
-
-```
-git clone https://github.com/kenzy-tran/take-ownership-challenge.git take-ownership
-git clone https://github.com/the-khiem7/AgentWorks.git agentworks
-```
-
-Copy thư mục `.kiro/` của AgentWorks vào dự án. Steering có sẵn trong `take-ownership/.kiro/steering/` vẫn được giữ.
-
-- Mac và Linux: `cp -R agentworks/.kiro/. take-ownership/.kiro/`
-- Windows: `Copy-Item -Recurse -Force agentworks\.kiro\* take-ownership\.kiro\`
-
-Tạo một repo **public** trống trên GitHub, trỏ bản clone về đó rồi push:
-
-```
-cd take-ownership
-git remote set-url origin https://github.com/<you>/take-ownership.git
-git add .
-git commit -m "Setup: AgentWorks"
-git push -u origin main
-```
-
-Trong Kiro, chọn **File**, **Open Folder**, chọn thư mục `take-ownership` (không phải `agentworks`), và đồng ý tin cậy (trust) thư mục khi được hỏi.
-
-Nếu chưa dùng AgentWorks bao giờ, hãy thử trước một yêu cầu nhỏ ở thư mục khác để quen với cách nó hỏi và xin duyệt.
+Cài công cụ và Kiro, clone repo này và thêm AgentWorks, tất cả trước giờ bắt đầu; thời gian cài đặt không tính vào 90 phút. Các bước nằm trong [`SETUP.vi.md`](SETUP.vi.md).
 
 ## Quy định
 
 1. Ban tổ chức ghi giờ bắt đầu và giờ kết thúc. Chỉ commit trong khoảng đó được tính.
-2. Làm trong bản clone của repo này, có thêm AgentWorks như phần chuẩn bị. Không sửa `docs/` và `seed/`.
-3. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`.
-4. Dùng đúng stack và bốn lệnh trong `docs/TECH_STACK.md`. Commit thường xuyên, ít nhất 5 commit trong giờ thi, không squash.
+2. Làm trong bản clone của repo này, có thêm AgentWorks như trong [`SETUP.vi.md`](SETUP.vi.md). Không sửa `docs/` và `seed/`.
+3. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`. Trong `agentworks-docs/` phải có ít nhất `requirements.md`, `execution-plan.md` và `audit.md`.
+4. Dùng đúng stack và bốn lệnh trong `docs/TECH_STACK.md`. Commit dần trong lúc làm: ít nhất 5 commit trong giờ thi, trải ra ít nhất 45 phút, không squash.
 5. Ghi `SUBMISSION.md` ở thư mục gốc: URL mở app, phần làm thêm đã làm, những gì chưa xong, và bước cài thêm nếu có.
 6. Push lên repo GitHub **public**, rồi nộp qua form của ban tổ chức: họ tên, email và link repo. Nộp lại nhiều lần thì lấy lần cuối.
 
@@ -93,7 +37,7 @@ AgentWorks chạy hai pha **Define** và **Deliver**, và chờ bạn duyệt sa
 
 | Phút | Bước của AgentWorks | Bạn làm | Commit |
 |---|---|---|---|
-| 0 - 15 | Workspace Scan, Requirements Analysis, Delivery Planning | Trả lời câu hỏi bằng một chữ cái, chọn **Lean**, tắt addon, bỏ các bước tuỳ chọn | `Define: requirements and plan` |
+| 0 - 15 | Workspace Scan, Requirements Analysis, Delivery Planning | Trả lời câu hỏi bằng một chữ cái, chọn **Lean**, tắt addon, bỏ các bước tuỳ chọn. Kiểm tra đã có `requirements.md` và `execution-plan.md` | `Define: requirements and plan` |
 | 15 - 25 | Solution Design hoặc Functional Design, nếu nó đề xuất | Kiểm tra mô hình dữ liệu và API khớp `docs/TECH_STACK.md` | `Define: design` |
 | 25 - 70 | Implementation | Duyệt kế hoạch rồi để nó build: cửa hàng, giỏ hàng, thanh toán, rồi quản trị | `Build: <phần vừa xong>` sau mỗi phần chạy được |
 | 70 - 82 | Build and Verify | Chạy `npm test`, dùng thử app theo success criteria | `Test: <phần vừa sửa>` |
@@ -112,7 +56,9 @@ và dữ liệu mẫu trong seed/seed-products.json.
 
 Tổng thời gian chỉ có 90 phút, nên:
 - dùng mức chi tiết Lean và tắt các addon,
-- chỉ chạy những bước thật cần, gộp thành một unit of work,
+- chạy Requirements Analysis và Delivery Planning để agentworks-docs/ có
+  requirements.md và execution-plan.md, ngoài ra chỉ chạy những bước thật cần,
+  gộp thành một unit of work,
 - làm phần bắt buộc trước, để mục "Extras, if there's time" ngoài phạm vi.
 ```
 
@@ -177,7 +123,7 @@ Không chạy được app thì chỉ tính điểm test, tài liệu AgentWorks
 | Trang tổng quan quản trị: doanh thu, số đơn, máy sắp hết hàng | +3 |
 | Một tính năng tự đề xuất, chạy được | +2 |
 
-Tổng điểm = phần bắt buộc + thưởng. Đạt hay không chỉ xét phần bắt buộc.
+Tổng điểm = phần bắt buộc + thưởng. Đạt hay không chỉ xét phần bắt buộc. Bằng điểm thì ai có commit cuối sớm hơn xếp trên.
 
 ## Bản quyền
 
