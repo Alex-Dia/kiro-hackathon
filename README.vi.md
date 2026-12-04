@@ -31,6 +31,12 @@ Cài công cụ và Kiro, clone repo này và thêm AgentWorks, tất cả trư�
 5. Ghi `SUBMISSION.md` ở thư mục gốc: URL mở app, phần làm thêm đã làm, những gì chưa xong, và bước cài thêm nếu có.
 6. Push lên repo GitHub **public**, rồi nộp qua [form của ban tổ chức](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): họ tên, email, link repo và link bài đăng LinkedIn về thử thách. Nộp lại nhiều lần thì lấy lần cuối.
 
+## Nộp bài
+
+**Form nộp bài:** https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform
+
+Điền họ tên, email, link repo và link bài đăng LinkedIn về thử thách.
+
 ## Cách làm gợi ý: AgentWorks trong 90 phút
 
 AgentWorks chạy hai pha **Define** và **Deliver**, và chờ bạn duyệt sau mỗi bước. Để vừa 90 phút, hãy giữ mọi thứ gọn và trả lời nhanh.

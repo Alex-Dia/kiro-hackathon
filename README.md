@@ -31,6 +31,12 @@ Install the tools and Kiro, clone this repo and add AgentWorks, all before the s
 5. Write `SUBMISSION.md` at the repo root: the URL that opens the app, the extras you built, what isn't finished, and any extra setup step.
 6. Push to your **public** GitHub repo, then submit through the [organizers' form](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): your name, email, repo link and the link to your LinkedIn post about the challenge. If you submit more than once, the last one counts.
 
+## Submit
+
+**Submission form:** https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform
+
+Fill in your name, email, repo link and the link to your LinkedIn post about the challenge.
+
 ## Suggested approach: AgentWorks in 90 minutes
 
 AgentWorks runs two phases, **Define** and **Deliver**, and waits for your approval after each stage. To fit in 90 minutes, keep it lean and answer quickly.
