@@ -24,12 +24,13 @@ Cài công cụ và Kiro, clone repo này và thêm AgentWorks, tất cả trư�
 
 ## Quy định
 
-1. Ban tổ chức ghi giờ bắt đầu và giờ kết thúc. Chỉ commit trong khoảng đó được tính.
-2. Làm trong bản clone của repo này, có thêm AgentWorks như trong [`SETUP.vi.md`](SETUP.vi.md). Không sửa `docs/` và `seed/`.
-3. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`. Trong `agentworks-docs/` phải có ít nhất `requirements.md`, `execution-plan.md` và `audit.md`.
-4. Dùng đúng stack và bốn lệnh trong `docs/TECH_STACK.md`. Commit dần trong lúc làm: ít nhất 5 commit trong giờ thi, trải ra ít nhất 45 phút, không squash.
-5. Ghi `SUBMISSION.md` ở thư mục gốc: URL mở app, phần làm thêm đã làm, những gì chưa xong, và bước cài thêm nếu có.
-6. Push lên repo GitHub **public**, rồi nộp qua [form của ban tổ chức](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): họ tên, email, link repo và link bài đăng LinkedIn về thử thách. Nộp lại nhiều lần thì lấy lần cuối.
+1. Thi theo nhóm, mỗi nhóm ít nhất 2 người. Mỗi nhóm làm chung một repo và nộp một lần; ghi họ tên mọi thành viên trong `SUBMISSION.md`.
+2. Ban tổ chức ghi giờ bắt đầu và giờ kết thúc. Chỉ commit trong khoảng đó được tính.
+3. Làm trong bản clone của repo này, có thêm AgentWorks như trong [`SETUP.vi.md`](SETUP.vi.md). Không sửa `docs/` và `seed/`.
+4. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`. Trong `agentworks-docs/` phải có ít nhất `requirements.md`, `execution-plan.md` và `audit.md`.
+5. Dùng đúng stack và bốn lệnh trong `docs/TECH_STACK.md`. Commit dần trong lúc làm: ít nhất 5 commit trong giờ thi, trải ra ít nhất 45 phút, không squash.
+6. Ghi `SUBMISSION.md` ở thư mục gốc: URL mở app, phần làm thêm đã làm, những gì chưa xong, và bước cài thêm nếu có.
+7. Push lên repo GitHub **public**, rồi nộp qua [form của ban tổ chức](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): họ tên, email, link repo và link bài đăng LinkedIn về thử thách. Nộp lại nhiều lần thì lấy lần cuối.
 
 ## Nộp bài
 
