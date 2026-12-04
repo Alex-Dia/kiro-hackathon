@@ -24,7 +24,7 @@ Cài công cụ và Kiro, clone repo này và thêm AgentWorks, tất cả trư�
 
 ## Quy định
 
-1. Thi theo nhóm, mỗi nhóm ít nhất 2 người. Mỗi nhóm làm chung một repo và nộp một lần; ghi họ tên mọi thành viên trong `SUBMISSION.md`.
+1. Thi theo nhóm, mỗi nhóm ít nhất 2 người. Mỗi nhóm làm chung một repo, một thành viên nộp form cho cả nhóm; ghi họ tên mọi thành viên trong `SUBMISSION.md`.
 2. Ban tổ chức ghi giờ bắt đầu và giờ kết thúc. Chỉ commit trong khoảng đó được tính.
 3. Làm trong bản clone của repo này, có thêm AgentWorks như trong [`SETUP.vi.md`](SETUP.vi.md). Không sửa `docs/` và `seed/`.
 4. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`. Trong `agentworks-docs/` phải có ít nhất `requirements.md`, `execution-plan.md` và `audit.md`.

@@ -24,7 +24,7 @@ Install the tools and Kiro, clone this repo and add AgentWorks, all before the s
 
 ## Rules
 
-1. Work in a team of at least 2 people. Each team builds in one repo and submits once; list every member's name in `SUBMISSION.md`.
+1. Work in a team of at least 2 people. Each team builds in one repo, and one member submits the form for the team; list every member's name in `SUBMISSION.md`.
 2. The organizers record the start and end times. Only commits between them count.
 3. Build in your clone of this repo, with AgentWorks added as in [`SETUP.md`](SETUP.md). Don't edit `docs/` or `seed/`.
 4. Use Kiro with AgentWorks, and commit `.kiro/` and `agentworks-docs/`. `agentworks-docs/` must hold at least `requirements.md`, `execution-plan.md` and `audit.md`.
