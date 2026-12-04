@@ -29,7 +29,7 @@ Install the tools and Kiro, clone this repo and add AgentWorks, all before the s
 3. Use Kiro with AgentWorks, and commit `.kiro/` and `agentworks-docs/`. `agentworks-docs/` must hold at least `requirements.md`, `execution-plan.md` and `audit.md`.
 4. Use the stack and the four commands in `docs/TECH_STACK.md`. Commit as you go: at least 5 commits during the session, spread over at least 45 minutes, no squashing.
 5. Write `SUBMISSION.md` at the repo root: the URL that opens the app, the extras you built, what isn't finished, and any extra setup step.
-6. Push to your **public** GitHub repo, then submit through the [organizers' form](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): your name, email and repo link. If you submit more than once, the last one counts.
+6. Push to your **public** GitHub repo, then submit through the [organizers' form](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): your name, email, repo link and the link to your LinkedIn post about the challenge. If you submit more than once, the last one counts.
 
 ## Suggested approach: AgentWorks in 90 minutes
 

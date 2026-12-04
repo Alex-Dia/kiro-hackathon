@@ -29,7 +29,7 @@ Cài công cụ và Kiro, clone repo này và thêm AgentWorks, tất cả trư�
 3. Dùng Kiro với AgentWorks, commit cả `.kiro/` và `agentworks-docs/`. Trong `agentworks-docs/` phải có ít nhất `requirements.md`, `execution-plan.md` và `audit.md`.
 4. Dùng đúng stack và bốn lệnh trong `docs/TECH_STACK.md`. Commit dần trong lúc làm: ít nhất 5 commit trong giờ thi, trải ra ít nhất 45 phút, không squash.
 5. Ghi `SUBMISSION.md` ở thư mục gốc: URL mở app, phần làm thêm đã làm, những gì chưa xong, và bước cài thêm nếu có.
-6. Push lên repo GitHub **public**, rồi nộp qua [form của ban tổ chức](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): họ tên, email và link repo. Nộp lại nhiều lần thì lấy lần cuối.
+6. Push lên repo GitHub **public**, rồi nộp qua [form của ban tổ chức](https://docs.google.com/forms/d/e/1FAIpQLSc9nHcleXMuvne-1UfOLJXP7ECCPv_GO8MjmdObtv5CjUPy7Q/viewform): họ tên, email, link repo và link bài đăng LinkedIn về thử thách. Nộp lại nhiều lần thì lấy lần cuối.
 
 ## Cách làm gợi ý: AgentWorks trong 90 phút
 
