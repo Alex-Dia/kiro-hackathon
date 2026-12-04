@@ -101,37 +101,6 @@ những gì chưa xong, và bước cài thêm nếu có.
 
 Hết giờ mà chưa xong thì ưu tiên success criteria 1, 3, 4 và 5.
 
-## Điểm
-
-**Phần bắt buộc: 100 điểm, đạt từ 60.**
-
-| Nhóm | Điểm |
-|---|---|
-| Chạy được bằng `npm install`, `npm run dev`, `npm run seed` | 10 |
-| Cửa hàng: ảnh, hạng, % pin, tìm, lọc, chi tiết | 25 |
-| Giỏ hàng và thanh toán, đúng quy tắc tiền và tồn kho | 30 |
-| Quản trị: thêm, sửa sản phẩm, danh sách đơn | 15 |
-| Lưu trữ bền, test pass, không lỗi console, giao diện theo brand | 10 |
-| Tài liệu AgentWorks và lịch sử commit | 10 |
-
-Không chạy được app thì chỉ tính điểm test, tài liệu AgentWorks và commit, tối đa 13 điểm.
-
-**Làm thêm: thưởng tối đa 20 điểm.**
-
-| Tính năng | Điểm |
-|---|---|
-| Sắp xếp sản phẩm theo giá hoặc theo % pin | +2 |
-| Giỏ hàng còn nguyên sau khi refresh trình duyệt | +2 |
-| Báo lỗi khi nhập sai số điện thoại (phải đúng 10 chữ số, bắt đầu bằng `0`) hoặc sai email lúc thanh toán | +2 |
-| Xoá sản phẩm ở quản trị, có hỏi xác nhận trước | +2 |
-| Đổi trạng thái đơn ở quản trị | +2 |
-| Đơn chuyển sang Đã huỷ thì hoàn lại tồn kho | +2 |
-| Khách tra cứu đơn bằng số điện thoại | +3 |
-| Trang tổng quan quản trị: doanh thu, số đơn, máy sắp hết hàng | +3 |
-| Một tính năng tự đề xuất, chạy được | +2 |
-
-Tổng điểm = phần bắt buộc + thưởng. Đạt hay không chỉ xét phần bắt buộc. Bằng điểm thì xét điểm UI/UX trên thang 10 (bố cục, phản hồi khi thao tác, báo lỗi và trạng thái trống, luồng mua hàng, độ tin cậy), điểm này không cộng vào tổng; nếu vẫn bằng thì ai có commit cuối sớm hơn xếp trên.
-
 ## Bản quyền
 
 Ảnh thiết bị lấy từ Wikimedia Commons, mỗi ảnh giữ giấy phép riêng ghi trong [`seed/images/CREDITS.md`](seed/images/CREDITS.md). Ảnh bìa tạo bằng AI. AgentWorks thuộc về tác giả của nó tại https://github.com/the-khiem7/AgentWorks.

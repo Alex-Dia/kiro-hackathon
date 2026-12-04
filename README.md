@@ -101,37 +101,6 @@ the extras built, what isn't finished, and any extra setup step.
 
 If time runs short, put success criteria 1, 3, 4 and 5 first.
 
-## Scoring
-
-**Required part: 100 points, pass at 60.**
-
-| Group | Points |
-|---|---|
-| Runs with `npm install`, `npm run dev`, `npm run seed` | 10 |
-| Store: photos, grade, battery, search, filters, product page | 25 |
-| Cart and checkout, with the money and stock rules right | 30 |
-| Admin: add and edit products, order list | 15 |
-| Data kept, tests pass, no console errors, interface follows the brand | 10 |
-| AgentWorks artifacts and commit history | 10 |
-
-If the app can't run, only the tests, the AgentWorks artifacts and the commits are scored, up to 13 points.
-
-**Extras: up to 20 bonus points.**
-
-| Feature | Points |
-|---|---|
-| Sort products by price or by battery | +2 |
-| The cart survives a browser refresh | +2 |
-| Checkout rejects an invalid phone number (must be exactly 10 digits starting with `0`) or an invalid email, with an error | +2 |
-| Delete a product in admin, with confirmation first | +2 |
-| Change an order's status in admin | +2 |
-| A cancelled order puts its items back in stock | +2 |
-| Customers look up their orders by phone number | +3 |
-| Admin overview: revenue, number of orders, devices running low | +3 |
-| A feature of your own that works | +2 |
-
-Total = required part + bonus. Passing depends on the required part only. On equal totals, a UI/UX score out of 10 (layout, feedback, errors and empty states, flow, trust), which isn't added to the total, decides; if that is also equal, the earlier last commit ranks higher.
-
 ## Credits
 
 The device photos come from Wikimedia Commons, each under its own license listed in [`seed/images/CREDITS.md`](seed/images/CREDITS.md). The cover image is AI-generated. AgentWorks is by its own authors at https://github.com/the-khiem7/AgentWorks.
