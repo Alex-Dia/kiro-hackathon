@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 export function formatVND(amount: number): string {
   if (amount === 0) return '0 ₫';
   return amount.toLocaleString('vi-VN') + ' ₫';
+=======
+/** Format VND: 190000 → "190.000 ₫" */
+export function formatVND(amount: number): string {
+  return amount.toLocaleString('vi-VN').replace(/,/g, '.') + ' ₫'
+>>>>>>> xuanan
 }
 
 export const GRADE_LABELS: Record<string, string> = {
@@ -8,19 +14,28 @@ export const GRADE_LABELS: Record<string, string> = {
   B: 'Light wear',
   C: 'Visible wear',
   Parts: 'For parts',
+<<<<<<< HEAD
 };
+=======
+}
+>>>>>>> xuanan
 
 export const GRADE_COLORS: Record<string, string> = {
   A: '#06D6A0',
   B: '#FFC145',
   C: '#F78C6B',
   Parts: '#EF476F',
+<<<<<<< HEAD
 };
+=======
+}
+>>>>>>> xuanan
 
 export const GRADE_TEXT_COLORS: Record<string, string> = {
   A: '#073B4C',
   B: '#073B4C',
   C: '#073B4C',
+<<<<<<< HEAD
   Parts: '#ffffff',
 };
 
@@ -44,3 +59,10 @@ export function validatePhone(phone: string): boolean {
 export function validateEmail(email: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
+=======
+  Parts: '#fff',
+}
+
+export const CATEGORIES = ['Laptop', 'Phone', 'Tablet', 'Accessory']
+export const GRADES = ['A', 'B', 'C', 'Parts']
+>>>>>>> xuanan
