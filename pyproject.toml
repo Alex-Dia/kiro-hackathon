@@ -1,0 +1,20 @@
+[project]
+name = "take-ownership-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.0",
+    "python-multipart>=0.0.12",
+    "aiofiles>=24.1.0",
+    "httpx>=0.29.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
