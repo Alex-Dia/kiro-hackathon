@@ -1,0 +1,112 @@
+.product-page {
+  padding: 2rem 1.5rem 3rem;
+}
+
+.back-btn {
+  margin-bottom: 1.5rem;
+}
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+@media (max-width: 700px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+  }
+}
+
+.product-detail-image {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.product-detail-image img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.product-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detail-category {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.product-detail-info h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.detail-price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.battery-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.battery-label {
+  font-size: 0.9rem;
+}
+
+.detail-grade-desc {
+  font-size: 0.9rem;
+  color: #555;
+  background: var(--color-page-bg);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+}
+
+.detail-description {
+  color: #444;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.detail-stock {
+  font-size: 0.9rem;
+}
+
+.add-to-cart-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.qty-picker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1.5px solid var(--color-sea-mist);
+  border-radius: var(--radius-sm);
+  padding: 0.1rem;
+}
+
+.qty-btn {
+  border: none;
+  padding: 0.4rem 0.75rem;
+  font-size: 1.1rem;
+}
+
+.qty-value {
+  min-width: 2rem;
+  text-align: center;
+  font-size: 1rem;
+}
