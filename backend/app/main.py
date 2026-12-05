@@ -10,7 +10,6 @@ from .routes.products import router as products_router
 from .routes.orders import router as orders_router
 
 SEED_DIR = Path(__file__).parent.parent.parent / "seed"
-DB_PATH = os.environ.get("DATABASE_URL", "take_ownership.db")
 
 
 def create_app(db_url: str | None = None, engine=None) -> FastAPI:

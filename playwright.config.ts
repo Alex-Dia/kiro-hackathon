@@ -1,4 +1,7 @@
 import { defineConfig } from '@playwright/test';
+import path from 'path';
+
+const e2eDb = path.resolve(__dirname, 'test_e2e.db');
 
 export default defineConfig({
   testDir: './e2e',
@@ -10,13 +13,10 @@ export default defineConfig({
   },
   webServer: [
     {
-      command: 'uv run uvicorn backend.app.main:app --port 8000',
+      command: `DATABASE_URL=sqlite:///${e2eDb} uv run python backend/seed.py && DATABASE_URL=sqlite:///${e2eDb} uv run uvicorn backend.app.main:app --port 8000`,
       port: 8000,
       reuseExistingServer: false,
       timeout: 30000,
-      env: {
-        DATABASE_URL: 'sqlite:///test_e2e.db',
-      },
     },
     {
       command: 'npm run dev --workspace=frontend',

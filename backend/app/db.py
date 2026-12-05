@@ -3,10 +3,12 @@ from pathlib import Path
 from sqlalchemy import create_engine, MetaData, Table, Column, String, Integer, Text, DateTime, func
 from sqlalchemy.engine import Engine
 
-DB_PATH = os.environ.get("DATABASE_URL", "take_ownership.db")
+# Default DB path relative to repo root (where the app is typically run from)
+_REPO_ROOT = Path(__file__).parent.parent.parent
+DB_PATH = os.environ.get("DATABASE_URL") or f"sqlite:///{_REPO_ROOT / 'take_ownership.db'}"
 
 def get_engine(db_url: str | None = None) -> Engine:
-    url = db_url or f"sqlite:///{DB_PATH}"
+    url = db_url or DB_PATH
     if url == "sqlite:///:memory:":
         from sqlalchemy.pool import StaticPool
         return create_engine(

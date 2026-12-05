@@ -1,32 +1,24 @@
-"""Reset the database to seed data and delete all orders."""
+"""Seed the database from seed/seed-products.json. Resets all data."""
 import json
-import os
 from pathlib import Path
-
-import sys
-sys.path.insert(0, str(Path(__file__).parent.parent))
-
-from backend.app.db import get_engine, metadata, products_table, orders_table, order_lines_table
-
-SEED_DIR = Path(__file__).parent.parent / "seed"
-DB_PATH = os.environ.get("DATABASE_URL", "take_ownership.db")
+from backend.database import engine
+from backend.models import metadata, products, orders, order_lines
 
 
-def seed():
-    engine = get_engine()
-    metadata.create_all(engine)
+SEED_FILE = Path(__file__).parent.parent / "seed" / "seed-products.json"
 
-    seed_file = SEED_DIR / "seed-products.json"
-    data = json.loads(seed_file.read_text())
 
-    from sqlalchemy import delete, insert
-
-    with engine.begin() as conn:
-        conn.execute(delete(order_lines_table))
-        conn.execute(delete(orders_table))
-        conn.execute(delete(products_table))
-        for p in data["products"]:
-            conn.execute(insert(products_table).values(
+def run_seed(eng=None):
+    if eng is None:
+        eng = engine
+    metadata.create_all(eng)
+    seed_data = json.loads(SEED_FILE.read_text(encoding="utf-8"))
+    with eng.begin() as conn:
+        conn.execute(order_lines.delete())
+        conn.execute(orders.delete())
+        conn.execute(products.delete())
+        for p in seed_data["products"]:
+            conn.execute(products.insert().values(
                 id=p["id"],
                 name=p["name"],
                 category=p["category"],
@@ -34,12 +26,12 @@ def seed():
                 battery=p["battery"],
                 price=p["price"],
                 stock=p["stock"],
-                description=p.get("description"),
-                image=p.get("image"),
+                description=p["description"],
+                image=p["image"],
             ))
-
-    print(f"Seeded {len(data['products'])} products. Orders cleared.")
+    print(f"Seeded {len(seed_data['products'])} products.")
 
 
 if __name__ == "__main__":
-    seed()
+    run_seed()
+    print("Done.")
