@@ -1,26 +1,35 @@
-import { defineConfig } from '@playwright/test';
-import path from 'path';
-
-const e2eDb = path.resolve(__dirname, 'test_e2e.db');
+import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './e2e',
-  timeout: 60000,
+  fullyParallel: false,
+  forbidOnly: !!process.env.CI,
+  retries: 0,
+  workers: 1,
+  reporter: 'list',
   use: {
     baseURL: 'http://localhost:5173',
-    channel: 'chrome',
-    headless: true,
+    trace: 'on-first-retry',
   },
+  projects: [
+    {
+      name: 'chromium',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+    },
+  ],
   webServer: [
     {
-      command: `DATABASE_URL=sqlite:///${e2eDb} uv run python backend/seed.py && DATABASE_URL=sqlite:///${e2eDb} uv run uvicorn backend.app.main:app --port 8000`,
-      port: 8000,
+      command: 'uv run uvicorn backend.main:app --port 8000',
+      url: 'http://localhost:8000/api/products',
       reuseExistingServer: false,
       timeout: 30000,
+      env: {
+        DB_PATH: '/tmp/test-e2e.db',
+      },
     },
     {
       command: 'npm run dev --workspace=frontend',
-      port: 5173,
+      url: 'http://localhost:5173',
       reuseExistingServer: false,
       timeout: 30000,
     },
