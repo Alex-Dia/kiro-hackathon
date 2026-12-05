@@ -1,5 +1,6 @@
 export function formatVND(amount: number): string {
-  return amount.toLocaleString('vi-VN').replace(/\./g, '.') + ' ₫';
+  if (amount === 0) return '0 ₫';
+  return amount.toLocaleString('vi-VN') + ' ₫';
 }
 
 export const GRADE_LABELS: Record<string, string> = {

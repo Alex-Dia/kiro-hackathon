@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { CartItem, getCart, updateCartItem, removeFromCart } from '../cart';
 import { formatMoney } from '../format';
@@ -82,7 +82,6 @@ export function Cart() {
         ))}
       </div>
 
-      {/* Summary */}
       <div style={{ background: '#fff', borderRadius: '12px', padding: '20px', boxShadow: '0 2px 8px rgba(7,59,76,0.08)', marginBottom: '24px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '10px', color: '#5a7a85' }}>
           <span>Subtotal</span>
